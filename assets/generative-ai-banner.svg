@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="title desc">
+<title id="title">Generative AI Engineering</title>
+<desc id="desc">Portfolio of afiffathin31. LLM applications, RAG systems, and document intelligence.</desc>
+<rect width="1280" height="320" rx="18" fill="#0d1726"/>
+<path d="M0 286H1280" stroke="#233247"/>
+<rect x="48" y="44" width="6" height="28" rx="3" fill="#67e8cf"/>
+<text x="70" y="64" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="600" letter-spacing="3" fill="#67e8cf">AFIFFATHIN31 / ENGINEERING PORTFOLIO</text>
+<text x="48" y="139" font-family="Segoe UI,Arial,sans-serif" font-size="53" font-weight="700" letter-spacing="-1" fill="#f4f7fb">Generative AI Engineer</text>
+<text x="50" y="186" font-family="Segoe UI,Arial,sans-serif" font-size="22" fill="#b4c3d5">LLM applications. RAG systems. Document intelligence.</text>
+<text x="50" y="248" font-family="Segoe UI,Arial,sans-serif" font-size="16" letter-spacing="2" fill="#8ea7bf">BUILD WITH EVIDENCE. ENGINEER FOR RELIABILITY.</text>
+<g fill="none" stroke="#304963" stroke-width="2">
+<path d="M1033 83L1157 112L1080 220L986 174Z"/>
+<path d="M1033 83L1080 220M986 174L1157 112"/>
+<circle cx="1080" cy="149" r="67" stroke-dasharray="4 8"/>
+</g>
+<g stroke="#0d1726" stroke-width="5">
+<circle cx="1033" cy="83" r="12" fill="#67e8cf"/>
+<circle cx="1157" cy="112" r="14" fill="#8ab9ff"/>
+<circle cx="1080" cy="220" r="12" fill="#67e8cf"/>
+<circle cx="986" cy="174" r="10" fill="#8ab9ff"/>
+<circle cx="1080" cy="149" r="18" fill="#f4f7fb"/>
+</g>
+</svg>
