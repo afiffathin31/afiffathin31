@@ -3,19 +3,20 @@
 </p>
 
 <p align="center">
-  <b>Python &amp; FastAPI</b> &nbsp;·&nbsp; <b>RAG &amp; Retrieval</b> &nbsp;·&nbsp; <b>LLM Integration</b> &nbsp;·&nbsp; <b>Document Intelligence</b>
+  <b>Python &amp; FastAPI</b> &nbsp;·&nbsp; <b>TypeScript &amp; Next.js</b> &nbsp;·&nbsp; <b>PostgreSQL RLS</b> &nbsp;·&nbsp; <b>RAG &amp; Multimodal AI</b> &nbsp;·&nbsp; <b>Document Intelligence</b>
 </p>
 
 # Hi, I'm @afiffathin31
 
-I build LLM applications that connect answers to source documents. My work focuses on retrieval quality, document processing, and reliable backend behavior, with interfaces that make evidence easy to inspect.
+I build LLM applications and multi-tenant operational systems that connect structured AI workflows to reliable backend behavior. My work focuses on retrieval quality, document processing, strict data isolation, and interfaces that make evidence easy to inspect.
 
-My projects span annual-report intelligence, AI-assisted competitor research, and legal-document extraction research.
+My projects span multi-tenant enterprise HRIS &amp; Operations Desk software, annual-report intelligence, AI-assisted competitor research, and legal-document extraction research.
 
 ## Selected projects
 
 | Project | What it does | Engineering focus |
 | :--- | :--- | :--- |
+| **[COMPANYKU HRIS & Ops Desk](https://github.com/afiffathin31/companyku-hris-showcase)** <br> Private implementation · public showcase | Multi-tenant B2B HRIS, geofenced PWA attendance, metadata-driven Operations Desk, Indonesian Payroll (`PPh 21 TER`), &amp; ATS. | 37-table PostgreSQL 16 `FORCE RLS`, 3-layer RBAC/ABAC + AES-256-GCM PII encryption, Gemini multimodal OCR/CV scoring with fallback chains &amp; quota tracking, 198 automated tests. |
 | **[NashTa AI](./case-studies/nashta-ai.md)** <br> Private implementation · public case study | Annual-report question answering with page citations and a document review workflow. | Hybrid retrieval with Qdrant and BM25/RRF; streaming responses; LLM response validation; recoverable vector indexing. |
 | **[Annual Report RAG](https://github.com/afiffathin31/annual-report-rag-nashta)** <br> Public prototype | Document intelligence and an AI copilot for exploring annual reports and business opportunities. | PDF extraction, PDF/printed-page references, evidence inspection, and an executive dashboard. |
 | **[Competitor Radar](https://github.com/afiffathin31/competitor-radar)** <br> Public prototype | AI-assisted competitor research, feature-gap analysis, and user-flow comparisons. | Multi-provider LLM adapters, data collection, structured analysis, and report exports. |
@@ -35,12 +36,12 @@ My projects span annual-report intelligence, AI-assisted competitor research, an
 
 | Area | Tools and techniques used across my projects |
 | :--- | :--- |
-| Backend | Python, FastAPI, Pydantic, HTTPX |
+| Backend | Python, FastAPI, Pydantic, HTTPX, TypeScript, Node.js, Drizzle ORM, PostgreSQL 16 (`FORCE RLS`) |
 | Retrieval | Qdrant, embeddings, BM25, reciprocal rank fusion |
-| LLM integration | OpenAI-compatible APIs, Qwen, multi-provider adapters |
-| Document intelligence | PyMuPDF, PDF provenance, parser evaluation, structured financial facts |
-| Frontend | React, TypeScript, Vite |
-| Engineering | pytest, frontend tests, Docker, Git, Server-Sent Events |
+| LLM integration | Google Gemini Multimodal API, OpenAI-compatible APIs, Qwen, multi-provider &amp; fallback adapters |
+| Document intelligence | PyMuPDF, multimodal OCR, PDF provenance, parser evaluation, structured financial facts |
+| Frontend | Next.js 15 (App Router), React, TypeScript, Tailwind CSS, PWA, Vite |
+| Engineering | Vitest, pytest, Turborepo, Docker, Git, Server-Sent Events |
 
 ## Engineering approach
 
@@ -54,6 +55,8 @@ My projects span annual-report intelligence, AI-assisted competitor research, an
 
 <p align="center">
   <a href="https://github.com/afiffathin31?tab=repositories">Explore my repositories</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/afiffathin31/companyku-hris-showcase">COMPANYKU showcase</a>
   &nbsp;·&nbsp;
   <a href="./case-studies/nashta-ai.md">NashTa AI case study</a>
   &nbsp;·&nbsp;
