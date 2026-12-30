@@ -1,28 +1,17 @@
 [← Back to profile](../README.md)
 
-# Legal RAG — Auditable Document Extraction Research
+# Legal GraphRAG App — Offline Indonesian Legal AI & Contract Compliance
 
-**Scope:** Research into the document pipeline that precedes retrieval and generation. The implementation and review artifacts are private.
+> **Full Public Showcase:** This early extraction research has matured into a full 100% offline Legal GraphRAG & HRIS contract compliance platform. View the complete architecture, live UI screenshots, Mermaid diagrams, and PDF portfolio dossiers at **[github.com/afiffathin31/legal-graphrag-showcase](https://github.com/afiffathin31/legal-graphrag-showcase)**.
 
-## The problem
+**Scope:** Air-gapped Indonesian statutory consultation, interactive legal knowledge graph exploration, and ephemeral RAM-only HRIS contract compliance checking. Source code, official PDF archives, and compiled databases remain private.
 
-A legal-document assistant depends on accurate extraction and structure. If clauses, article boundaries, tables, or reading order are damaged, retrieval can surface misleading evidence even when generation is fluent.
+## Key Engineering Highlights
 
-## Research focus
+- **Dual-ID Legal Knowledge Graph:** Maps 91 statutory documents (77 cross-sector Laws, 15,263 norm nodes, 9,891 edges) separating printed provenance (`source_uid`) from canonical norm identity (`canonical_norm_id`) to handle Omnibus amendments and repeals accurately.
+- **Hybrid Retrieval + 2-Hop Expansion:** Combines `SQLite FTS5` and `BAAI/bge-m3` (`14,151` vectors) via RRF with per-issue quota protection and topical mismatch quarantine (**17/17** cross-sector benchmark).
+- **Deterministic AI Safety:** Pre-LLM Epistemic `ConclusionGate` blocks premature legal verdicts when decisive facts are missing; offline `G6`/`G7` claim verifiers check figures, multipliers, statutory subunits, deontic polarity, and party direction with `0` extra LLM calls.
+- **Air-Gapped & RAM-Only Privacy:** Runs strictly on `127.0.0.1` (`Ollama` `qwen2.5:14b-instruct` + `bge-m3`), with 4 offline React/TypeScript SPA portals and `0`-persistence RAM-only contract inspection.
+- **Verification Discipline:** Locked `v2` release freeze (**62/62** independent forensic audit findings verified, **233/233** `pytest`) and active Stage `2A–2B` branch (**393/393** `pytest`).
 
-- Preserve original PDFs and source hashes as the reference.
-- Retain page coordinates, extraction candidates, and provenance for review.
-- Evaluate text fidelity and document structure separately.
-- Investigate parser and layout failures with reproducible artifacts.
-- Keep automated checks distinct from human adjudication and independent review.
-- Use explicit quality gates before allowing a corpus into a RAG index.
-
-## Engineering relevance
-
-This work treats document ingestion as a measurable part of the RAG system. The goal is to identify where evidence becomes unreliable, make that failure inspectable, and prevent unreviewed extraction from being treated as trusted context.
-
-## Current boundary
-
-This is extraction and review research, with quality gates still open. It is not presented as a production legal assistant, an index-ready corpus, or a completed human-gold benchmark. Automated checks and visual reviews do not establish legal accuracy.
-
-No source PDFs, legal-review records, or internal project artifacts are published here.
+For live screenshots, full diagrams, and downloadable PDF dossiers, visit **[afiffathin31/legal-graphrag-showcase](https://github.com/afiffathin31/legal-graphrag-showcase)**.
